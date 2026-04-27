@@ -53,7 +53,7 @@
       "dialogue": [
         {
           "character": "はな",
-          "text": "あの深刻な顔、まさか督促状？\nまさか借金まみれ？",
+          "text": "あの深刻な顔、督促状？\nまた借金まみれ？",
           "type": "thought",
           "bubble_position": "right",
           "bubble_avoid_face_zone": false,
@@ -61,11 +61,11 @@
         },
         {
           "character": "はな",
-          "text": "……ねえ、その封筒、何かの支払い？",
+          "text": "その封筒、何かの支払い？",
           "type": "normal",
-          "bubble_position": "right",
+          "bubble_position": "left",
           "bubble_avoid_face_zone": false,
-          "highlight": "……ねえ、その封"
+          "highlight": "支払い"
         }
       ],
       "background": "夜のマンションのリビング",
@@ -83,7 +83,7 @@
       "structure": "承"
     },
     {
-      "description": "まさとは涙目になりながら封筒を差し出す。中身は図書館からの督促ハガキ。",
+      "description": "まさとは涙目になりながら封筒を差し出す。中身は電気代の督促ハガキ。",
       "characters": [
         "はな",
         "まさと"
@@ -91,7 +91,7 @@
       "dialogue": [
         {
           "character": "まさと",
-          "text": "ごめん……返却 期限を忘れてて。延滞料金が100円も取られちゃうんだ……",
+          "text": "期限を忘れてて\n延滞料金100円だって",
           "type": "shout",
           "bubble_position": "right",
           "bubble_avoid_face_zone": false,
@@ -99,18 +99,18 @@
         },
         {
           "character": "はな",
-          "text": "……ひゃくえん？",
-          "type": "normal",
-          "bubble_position": "right",
+          "text": "100円？",
+          "type": "thought",
+          "bubble_position": "left",
           "bubble_avoid_face_zone": false,
-          "highlight": "……ひゃくえん？"
+          "highlight": "100円"
         }
       ],
       "background": "リビング（照明が少し明るくなる）",
       "effects": [
         {
           "text": "",
-          "visual": "図書館の督促ハガキのクローズアップ。表示される数字や金額は読める程度でよい（セリフと整合）"
+          "visual": "携帯電話代の督促ハガキのクローズアップ。表示される数字や金額は読める程度でよい（セリフと整合）"
         },
         {
           "text": "ポカーン",
@@ -121,20 +121,13 @@
       "structure": "転"
     },
     {
-      "description": "膝から崩れ落ちるはなと、ショックで固まっているまさと。はなが全力でツッコミを入れる。",
+      "description": "膝から崩れ落ちるはなとが泣いて顔を両手で抑えて、ショックで固まっているまさと。はなが全力でツッコミを入れる。",
       "characters": [
         "はな",
         "まさと"
       ],
       "dialogue": [
-        {
-          "character": "はな",
-          "text": "100円でそんな死にそうな顔しないでよ！ 紛らわしいわ！！",
-          "type": "shout",
-          "bubble_position": "right",
-          "bubble_avoid_face_zone": false,
-          "highlight": "100円でそんな"
-        },
+      
         {
           "character": "ナレーション",
           "text": "トラウマが生んだ巨大な幻",
