@@ -1,0 +1,165 @@
+{
+  "title": "タクシー代",
+  "theme": "マッチングアプリでのデート帰り",
+  "twist_pattern": "ドラゴンの卵",
+  "plot_twist_type": "存在の転換（遠→近）",
+  "plot_twist_description": "タクシー代を奢らせようと遠いふりをして交渉していたが、走ってしまって既に自宅の目の前に到着していたことに気づかなかった。",
+  "plot_twist_pattern": "ドラゴンの卵",
+  "panels": [
+    {
+      "description": "夜の公園のベンチで、はながわざとらしく肩を落とし、時計を気にしている。隣に座るまさと。はなは心の中でタクシー代を期待している。",
+      "background": "夜の公園、ベンチ、街灯",
+      "panel_number": 1,
+      "structure": "起",
+      "characters": [
+        "はな",
+        "まさと"
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "終電、逃しちゃった……\n夜道こわいし、タクシーで帰ろっかな",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "終電"
+        },
+        {
+          "character": "はな",
+          "text": "（ここで「出すよ」って言うはず……！）",
+          "type": "thought",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "出すよ"
+        }
+      ],
+      "effects": [
+        {
+          "text": "チラッ",
+          "visual": "はながまさとの財布の方を伺い見る視線"
+        }
+      ]      
+    },
+    {
+      "description": "まさとが立ち上がり、お酒もかなり飲んで顔が赤くなり、少し走ろうかと提案する。そして突然急に走り出す。はなは驚き、効果字「ええっ？」（吹き出しなし）で反応しつつ追いかける。",
+      "background": "ダッシュでまさとが走って、はなが後ろから追いかけている",
+      "panel_number": 2,
+      "structure": "承",
+      "characters": [
+        "はな",
+        "まさと"
+      ],
+      "dialogue": [
+        {
+          "character": "まさと",
+          "text": "少し飲んだから走ろっか",
+          "type": "shout",
+          "bubble_position": "right_bottom",
+          "bubble_avoid_face_zone": false,
+          "highlight": "走ろっか"
+        }
+      ],
+      "effects": [
+        {
+          "text": "ええっ？",
+          "visual": "はなの表情付近に、吹き出し枠のない感情・ギャグ用の効果文字として大きく描く（セリフ吹き出しは使わない）"
+        },
+        {
+          "text": "ハッ！",
+          "visual": "はなの顔の横に大きな衝撃マーク"
+        }
+      ]
+    },
+    {
+      "description": "まさとが立ちどまる。右にいるはなはひざを手で抑えて、下を向いて呼吸をはあはあ言いながら。まさとに話しかける。まさとはにこやかにマンションに向かって手をさす",
+      "background": "マンションの入り口前、歩き去ろうとするまさと",
+      "panel_number": 3,
+      "structure": "転",
+      "characters": [
+        "はな",
+        "まさと"
+      ],
+      "character_screen_positions": {
+        "はな": "right",
+        "まさと": "left"
+      },
+      "dialogue": [
+        {
+          "character": "まさと",
+          "text": "ほら、見上げてごらん！",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "ここ"
+        },
+        {
+          "character": "はな",
+          "text": "なんで走り出したの？ここはどこ？",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "走り出した"
+        }
+      ],
+      "effects": [
+        {
+          "text": "ハアハア",
+          "visual": "疲労困憊に口から息が漏れている様子"
+        }
+      ]
+    },
+    {
+      "description": "右にいるはなが、まさとが指差した場所をみて驚く。そこははなのマンションだった。まさとはにっこり満面の笑顔でガッツポーズしている。はなは落胆の表情で愕然とする",
+      "background": "はなのマンションのエントランス前",
+      "panel_number": 4,
+      "structure": "結",
+      "characters": [
+        "はな",
+        "まさと"
+      ],
+      "character_screen_positions": {
+        "はな": "right",
+        "まさと": "left"
+      },
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "私の家！？",
+          "type": "normal",
+          "bubble_position": "right_bottom",
+          "bubble_avoid_face_zone": false,
+          "highlight": "私の家"
+        },
+        {
+          "character": "まさと",
+          "text": "タクシー代浮いて、よかったああああ！",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "タクシー代"
+        }
+      ],
+      "effects": [
+        {
+          "text": "",
+          "visual": "はながっくりした顔で驚く"
+        },
+        {
+          "text": "ガーン",
+          "visual": "はなの周囲に縦線のショックオーラ"
+        }
+      ]
+    }
+  ],
+  "instagram_hook": "タクシー代を浮かせようとした結果、まさかの結末に。欲張りすぎると足元が見えなくなること、ありますよね……。😂",
+  "character_outfits": {
+    "はな": "LONG STRAIGHT brown hair past shoulders with bangs covering forehead（おでこは見えない）。white and blue horizontal WIDE striped T-shirt（淡い水色の太ボーダー、等間隔）+ light blue jeans。白ニットや無地トップスは不可。",
+    "まさと": "キャラクターシート masato.png と同一。short brown wavy hair、casual shirt/sweat系。別人化しない。"
+  },
+  "metadata": {
+    "generated_at": "2026-04-24T13:28:09.802563",
+    "pattern_category": "from_three_twists_last",
+    "pattern_name": "ドラゴンの卵",
+    "validation_errors": []
+  }
+}
