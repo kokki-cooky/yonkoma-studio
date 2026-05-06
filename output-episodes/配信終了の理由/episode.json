@@ -1,0 +1,188 @@
+{
+  "title": "配信終了の理由",
+  "theme": "恋愛ネタを気軽に募集（ひとこと投稿OK）",
+  "twist_pattern": "配信終了危機",
+  "plot_twist_type": "募集告知4コマ",
+  "plot_twist_description": "ネタ不足の危機を提示し、重い体験談ではなく気軽な恋愛ネタ投稿へ誘導するストーリー構成。",
+  "plot_twist_pattern": "配信終了危機",
+  "panels": [
+    {
+      "description": "カフェで、さきが慌ててはなの元へ駆け寄る。はなは突然の様子に目を見開いて驚いている。",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "left"
+        },
+        {
+          "name": "さき",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "さき",
+          "text": "ハナシテの4コマが\n終了しちゃうって知ってた？",
+          "type": "shout",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "終了"
+        },
+        {
+          "character": "はな",
+          "text": "えっ、どうして？",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false
+        }
+      ],
+      "background": "明るいカフェ店内",
+      "effects": [
+        {
+          "text": "ガーン",
+          "visual": "はなの頭上に衝撃文字。顔を隠さない位置"
+        },
+        {
+          "text": "",
+          "visual": "さきの背後に稲妻のような緊急演出ライン"
+        }
+      ],
+      "panel_number": 1,
+      "structure": "起"
+    },
+    {
+      "description": "なおみが合流し、ネタ不足の状況を説明する。はなは青ざめながらスマホを見る。",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "center"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        },
+        {
+          "name": "なおみ",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "なおみ",
+          "text": "恋愛ネタが足りないからだって",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "恋愛ネタ"
+        }
+      ],
+      "background": "1コマ目と同じ背景",
+      "effects": [
+        {
+          "text": "恋愛ネタ",
+          "visual": "スタンプ風に配置。はなの背後に配置"
+        },
+        {
+          "text": "",
+          "visual": "LINE吹き出し風の装飾ボックスを背景にうっすら配置"
+        }
+      ],
+      "panel_number": 2,
+      "structure": "承"
+    },
+    {
+      "description": "はなはスマホ画面を見つめながらコメント欄を確認している。さきとなおみは視聴者（カメラ）側に体を向け、語りかけるように『ひとこと投稿でOK』と励ます。",
+    "characters": [
+        {
+          "name": "はな",
+          "screen_position": "center"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        },
+        {
+          "name": "なおみ",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "さき",
+          "text": "みんなから恋愛ネタを募集すればいいじゃん！\n公式のコメント欄で",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "公式のコメント欄"
+        },
+        {
+          "character": "なおみ",
+          "text": "『あるある』を一言だけでもいいみたい",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "あるある"
+        }
+      ],
+      "background": "1コマ目と同じ背景。はなは視線をスマホに落とし、さき・なおみは正面（視聴者側）を向いた構図",
+      "effects": [
+        {
+          "text": "",
+          "visual": "カンタンにコメントを送ることができるイメージ"
+        },
+        {
+          "text": "",
+          "visual": "不安から安心へ切り替わるよう明るめトーン"
+        }
+      ],
+      "panel_number": 3,
+      "structure": "転"
+    },
+    {
+      "description": "中央にはなの喜び表情を正面を向いて大きく表示。コメントするというイメージのスマホ投稿画面を添えて、ひとこと投稿を促すCTAコマ。最後のコマははなだけが登場する。スマホの画面は特に文字は入れない",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "center"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "『一言ネタ』だけで\nゲスト投稿もOK",
+          "type": "shout",
+          "bubble_position": "right_top",
+          "bubble_avoid_face_zone": false,
+          "highlight": "一言ネタ"
+        },
+        {
+          "character": "ナレーション",
+          "text": "ログイン不要！今すぐ投稿！",
+          "type": "caption",
+          "bubble_position": "center_bottom",
+          "bubble_avoid_face_zone": false
+        }
+      ],
+      "background": "明るい背景 + コメント投稿ページのUIイメージ",
+      "effects": [
+        {
+          "text": "",
+          "visual": "カンタンにコメントを送ることができる装飾"
+        }
+      ],
+      "panel_number": 4,
+      "structure": "結"
+    }
+  ],
+  "instagram_hook": "恋愛の『あるある』を一言だけでも大歓迎！ 公式お知らせのコメント欄でネタ募集中。ログイン不要でゲスト投稿OK！",
+  "character_outfits": {
+    "なおみ": "ROUND GLASSES (MUST wear round glasses), LONG WAVY BROWN HAIR (shoulder-length or longer), white collared blouse, navy blue skirt",
+    "さき": "VERY SHORT chin-length bob（あご丈ショートボブ）で forehead visible。pink/salmon cardigan over white inner top + brown chino pants。はなのボーダー服を着せない。",
+    "はな": "LONG STRAIGHT brown hair past shoulders with bangs covering forehead（おでこは見えない）。white and blue horizontal WIDE striped T-shirt（淡い水色の太ボーダー、等間隔）+ light blue jeans。白ニットや無地トップスは不可。"
+  },
+  "metadata": {
+    "generated_at": "2026-04-21T18:15:00",
+    "pattern_category": "manual_story_campaign",
+    "pattern_name": "配信終了危機",
+    "validation_errors": []
+  }
+}
