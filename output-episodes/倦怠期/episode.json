@@ -1,0 +1,174 @@
+{
+  "title": "倦怠期",
+  "theme": "マッチングアプリで出会ったカップルの日常",
+  "twist_pattern": "ドラゴンの卵（遠→近）",
+  "plot_twist_type": "存在の転換",
+  "plot_twist_description": "倦怠期が来ない特別な理由を遠くに探していたが、実は目の前の相手が「天然すぎて退屈する暇がない」という身近な事実が原因だった。",
+  "plot_twist_pattern": "フランケンウルフ",
+  "panels": [
+    {
+      "description": "カフェで、はなが笑顔でスマホの画面をさきに見せながら、はなが楽しそうに話している。さきは不思議そうな顔をして聞いている。",
+      "background": "お洒落なカフェの店内。テーブルにはコーヒーがある。",
+      "panel_number": 1,
+      "structure": "起",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "right"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "4年で倦怠期ってホント？\n私なんか今でも毎日ドキドキしてるんだけど",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "4年で倦怠期"
+        },
+        {
+          "character": "さき",
+          "text": "どんな時にドキドキするの？",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "ドキドキ"
+        }
+      ],
+      "effects": [
+        {
+          "text": "バクバク",
+          "visual": "はなの胸元付近。小さなハートが飛んでいる"
+        }
+      ]
+    },
+    {
+      "description": "はなが指を折り数えながら、勢いよく最近の出来事を列挙する。さきは驚いた表情をしている",
+      "background": "カフェの店内。まさとが洗剤をもって笑顔でいる吹き出しがはなの頭上にある。",
+      "panel_number": 2,
+      "structure": "承",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "right"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "『新しい洗剤買った！』って\nわざわざ写真送ってきたり",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "新しい洗剤"
+        },
+        {
+          "character": "さき",
+          "text": "ええ？",
+          "type": "thought",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false
+        }
+      ],
+      "effects": [
+        {
+          "text": "",
+          "visual": "はなの周りはキラキラマークが浮かんでいる"
+        }
+      ]
+    },
+    {
+      "description": "はなは指を折り数えながら身振り手振りで話し、目を細め口を大きく開けてゲラゲラ笑い（笑い声が伝わるほどの大笑い）。さきは目と口を見開き眉を吊り上げ、手を顔の前に当てた強い驚きの表情。",
+      "background": "カフェの店内。はなの頭上の思考吹き出しの中に、開いた傘をさしたまま傘を指差し、真顔のまさとが立っている（洗剤は描かない）。",
+      "panel_number": 3,
+      "structure": "転",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "right"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "傘を差しながら『傘忘れた』って\nもう動悸が止まらないの！",
+          "type": "shout",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "傘忘れた"
+        },
+        {
+          "character": "さき",
+          "text": "ぎゃっ",
+          "type": "shout",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "ぎゃっ"
+        }
+      ],
+      "effects": [
+        {
+          "text": "",
+          "visual": "はなの周りに笑いの涙やキラキラ、さきの周りにびっくりマークと集中線"
+        }
+      ]
+    },
+    {
+      "description": "さきが深くため息をつく。はなはずっとゲラゲラ笑っている",
+      "background": "カフェの店内。さきが深くため息をつく吹き出しがはなの頭上にある。はなはずっとゲラゲラ笑っている。",
+      "panel_number": 4,
+      "structure": "結",
+      "characters": [
+        {
+          "name": "はな",
+          "screen_position": "right"
+        },
+        {
+          "name": "さき",
+          "screen_position": "left"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "ナレーション",
+          "text": "天然カップルに倦怠期なし",
+          "type": "caption"
+        }
+      ],
+      "effects": [
+        {
+          "text": "ガーン",
+          "visual": "はなの背後に縦に走る青い影の線"
+        },
+        {
+          "text": "",
+          "visual": "さきの周りには疲れたマークが浮かんでいる"
+        }
+      ]
+    }
+  ],
+  "instagram_hook": "読者投稿の「4〜5年で別れたくなる／30歳前の結婚と気持ちのズレ」をヒントにした4コマ。恋愛ネタはまだ募集中—コメントで一言でもOK。",
+  "character_outfits": {
+    "さき": "VERY SHORT chin-length bob（あご丈ショートボブ）で forehead visible。pink/salmon cardigan over white inner top + brown chino pants。はなのボーダー服を着せない。",
+    "はな": "LONG STRAIGHT brown hair past shoulders with bangs covering forehead（おでこは見えない）。white and blue horizontal WIDE striped T-shirt（淡い水色の太ボーダー、等間隔）+ light blue jeans。白ニットや無地トップスは不可。",
+    "まさと": "キャラクターシート masato.png と同一。short brown wavy hair、casual shirt/sweat系。別人化しない。"
+  },
+  "metadata": {
+    "generated_at": "2026-05-14T17:21:22.455946",
+    "pattern_category": "from_three_twists_last",
+    "pattern_name": "（任意・例: フランケンウルフ）",
+    "validation_errors": []
+  }
+}
