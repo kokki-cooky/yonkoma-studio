@@ -1,0 +1,171 @@
+{
+  "title": "人間シャンパンタワー",
+  "theme": "Xで炎上したバー店内の人間シャンパンタワー騒動に憧れる男と、出資目的のシビアな女性の現実",
+  "twist_pattern": "ドラウルフ",
+  "plot_twist_type": "正体の転換（D→W）",
+  "plot_twist_description": "権力者（資本家）の真似事をして悦に入っているが、女性側のシビアな打算を突きつけられ、自分にはそんな財力も価値もない現実（W）に直面する。",
+  "plot_twist_pattern": "ドラウルフ",
+  "panels": [
+    {
+      "description": "カフェの客席。まさとが身を乗り出し、目を輝かせて得意げに、Xで炎上したバー店内の人間シャンパンタワー騒動への憧れを語っている。はなは呆れた表情で腕を組んで聞いている。まさとの背後にだけ、妄想イメージとして小さくキラキラしたシャンパンタワー（積み上がったグラスの塔）を薄く描いてもよいが、現実のテーブル上には置かない。画面右上に小さな斜めカット割りを入れ、そこだけ暗めのバー店内で、成人女性3人がビキニ水着姿で組み立て体操のように人間ピラミッドを作り、全員が顔を手前に向けてニコニコ笑っているコミカルな妄想イメージを描く。女性たちは全員楽しそうに笑っており、裸、過度な露出、性的なポーズにはしない。札束、紙幣、硬貨、財布、乱雑な酒瓶、英語文字、ローマ字は絶対に描かないこと。まさとはパネル全体で同じ服装（水色の開いたシャツ、白いTシャツ、濃いグレーのパンツ）を必ず着ている。",
+      "background": "明るくオシャレなカフェの店内",
+      "panel_number": 1,
+      "structure": "起",
+      "characters": [
+        {
+          "name": "まさと",
+          "screen_position": "left"
+        },
+        {
+          "name": "はな",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "まさと",
+          "text": "俺もいつか港区女子を集めて\n人間シャンパンタワーやりたいわ〜",
+          "type": "normal",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "人間シャンパンタワー"
+        }
+      ],
+      "effects": [
+        {
+          "text": "ウキウキ",
+          "visual": "まさとの周りに星マークのポップなエフェクト"
+        }
+      ],
+      "inset_cuts": [
+        {
+          "position": "top_right",
+          "shape": "diagonal_triangle",
+          "size": "small",
+          "character": "港区女子3人",
+          "expression": "3人とも顔を手前に向けて楽しそうにニコニコ笑っている。明るくコミカルで、悪意や色気を強調しない表情",
+          "description": "暗めのバー店内。成人女性3人がビキニ水着姿で、組み立て体操のような人間ピラミッドを作っている。3人全員が顔を手前に向けてニコニコ笑っている。Xで炎上した動画の話題を連想させるが、裸ではなく必ずビキニ水着にする。コミカルな妄想イメージ。裸、過度な露出、性的なポーズ、英語文字、ローマ字、札束、紙幣、硬貨、財布、酒瓶は描かない。カット内の人物もメイン画面と同じ線画・顔の描き方・塗り・彩度にする"
+        }
+      ]
+    },
+    {
+      "description": "カフェの客席の対面構図。はなが完全にドン引きした表情で、氷のように冷ややかな視線をまさとに向けている。まさとは同じ客席で少しムッとしている。現実のテーブル上にはカフェのカップだけ。シャンパンタワーは描くなら小さな妄想アイコン程度に留め、酒瓶、札束、裸の人物、ニュース映像、スマホ画面は描かない。",
+      "background": "カフェの店内",
+      "panel_number": 2,
+      "structure": "承",
+      "characters": [
+        {
+          "name": "まさと",
+          "screen_position": "left"
+        },
+        {
+          "name": "はな",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "ニュースの真似？\n倫理観終わってるし本当に痛い",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "本当に痛い"
+        }
+      ]
+    },
+    {
+      "description": "カフェの客席。まさとはパネル1〜2と同じ服装のまま両手を広げて、必死で焦った表情でシャンパンタワー文化を擁護している。はなは冷静で少し呆れた表情で、口元に手を当てて分析するようなポーズ。構図は左右の人物がはっきり見える中景。現実の店内にはカフェの客席だけを描き、酒瓶、札束、紙幣、硬貨、財布、パーティー会場、裸の人物は絶対に描かない。",
+      "background": "カフェの店内",
+      "panel_number": 3,
+      "structure": "転",
+      "characters": [
+        {
+          "name": "まさと",
+          "screen_position": "left"
+        },
+        {
+          "name": "はな",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "まさと",
+          "text": "あれは男の絶対的な権力と\n財力の証しなんだよ！",
+          "type": "shout",
+          "bubble_position": "left",
+          "bubble_avoid_face_zone": false,
+          "highlight": "男の絶対的な権力"
+        }
+      ],
+      "effects": [
+        {
+          "text": "ドンッ",
+          "visual": "まさとの背後に力強い集中線"
+        }
+      ]
+    },
+    {
+      "description": "カフェの客席テーブルを中心にした構図。はなは冷ややかな笑顔で指を突き立てている。まさとは客席側でテーブルにうずくまるように前かがみになり、青ざめて絶望の表情をしている。画面左上に小さな斜めカット割りを入れ、そこだけ港区女子が水着姿の上半身で、人を騙して得をすることを楽しんでいるようにニヤニヤ笑っている妄想イメージを描く。水着の女性は成人女性で、上半身のみ、露出控えめ、裸にはしない。シャンパン、グラス、酒瓶、札束、紙幣、硬貨、財布、レジ、ピラミッド、裸の人物、英語文字、ローマ字は絶対に描かない。まさとはパネル1〜3と同じ服装（水色の開いたシャツ、白いTシャツ、濃いグレーのパンツ）を必ず着ている。線の太さ、顔の描き方、塗り、彩度、明るさ、線画のタッチはパネル3と完全に同じにする。別タッチ、別画風、別イラストレーター風、厚塗り、写実画風、リアル調、ギャグ漫画風への変化は禁止。",
+      "background": "カフェの客席。レジ前ではない",
+      "panel_number": 4,
+      "structure": "結",
+      "characters": [
+        {
+          "name": "まさと",
+          "screen_position": "left"
+        },
+        {
+          "name": "はな",
+          "screen_position": "right"
+        }
+      ],
+      "dialogue": [
+        {
+          "character": "はな",
+          "text": "あの子たち『今後のビジネスで出資してもらうための打算』で\nやってるだけだからね？",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "出資してもらうため"
+        },
+        {
+          "character": "はな",
+          "text": "あんたの年収じゃ\nただカモられて終わるだけだよ",
+          "type": "normal",
+          "bubble_position": "right",
+          "bubble_avoid_face_zone": false,
+          "highlight": "ただカモられて"
+        }
+      ],
+      "effects": [
+        {
+          "text": "グサァッ",
+          "visual": "まさとの背中に見えない矢が刺さったようなショックの表現。札・硬貨・シャンパンは描かない"
+        }
+      ],
+      "inset_cuts": [
+        {
+          "position": "top_left",
+          "shape": "diagonal_triangle",
+          "size": "small",
+          "character": "港区女子",
+          "expression": "人を騙して得をしているような、悪だくみのニヤニヤ笑い。目を細めた余裕のある表情",
+          "description": "成人女性の上半身だけ。露出控えめの上品な水着姿。片手を口元に添えて、人を騙してカモにすることを楽しむようにニヤニヤ笑っている。裸、下半身、過度な露出、英語文字、札束、紙幣、硬貨、財布、酒瓶は描かない。カット内の人物もメイン画面と同じ線画・顔の描き方・塗り・彩度にする"
+        }
+      ]
+    }
+  ],
+  "instagram_hook": "港区のシャンパンタワーに憧れる男に、打算的な「資本主義の現実」を突きつけてみた結果…",
+  "character_outfits": {
+    "はな": "LONG STRAIGHT brown hair past shoulders with bangs covering forehead（おでこは見えない）。white and blue horizontal WIDE striped T-shirt（淡い水色の太ボーダー、等間隔）+ light blue jeans。白ニットや無地トップスは不可。",
+    "まさと": "キャラクターシート masato.png と同一。short brown wavy hair。light blue chambray open shirt（前を開けた水色シャツ）over visible white crew-neck T-shirt + dark gray pants。全パネルで同じ服装。閉じたシャツ・スーツ・パーカー・黒シャツ・別色トップス不可。別人化しない。"
+  },
+  "metadata": {
+    "generated_at": "2026-05-19T12:00:00.000000",
+    "pattern_category": "notebooklm_manual",
+    "pattern_name": "ドラウルフ",
+    "validation_errors": []
+  }
+}
